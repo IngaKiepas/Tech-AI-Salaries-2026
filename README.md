@@ -24,7 +24,7 @@ The rapid adoption of generative AI and shifting remote-work policies have resha
 
 * **Dataset Title:** *Tech & AI Salaries Atlas 2026: 8k+ Verified Roles*
 * **Repository & Author:** Publicly available on [Kaggle](https://www.kaggle.com/datasets/muhammadahmerkhan/tech-and-ai-salaries-atlas-2026-8k-verified-roles) (curated by Muhammad Ahmer Khan).
-* **Primary Data Collection Method:** Unlike self-reported salary surveys, this dataset was compiled directly from **official Applicant Tracking Systems (ATS)**—such as **Greenhouse** and **Lever**—hosted on the public career pages of **196 technology companies** (including AI-native labs like OpenAI, Anthropic, and Databricks, alongside broader SaaS and tech enterprises).
+* **Primary Data Collection Method:** Unlike self-reported salary surveys, this dataset was compiled directly from **official Applicant Tracking Systems (ATS)** - such as **Greenhouse** and **Lever** - hosted on the public career pages of **196 technology companies** (including AI-native labs like OpenAI, Anthropic, and Databricks, alongside broader SaaS and tech enterprises).
 * **Data Verifiability & Scope:**
   * Contains **8,048 active job postings** collected in 2026, each linked to its original job requisition (`job_url`) and featuring legally disclosed annual USD base salary ranges (`salary_usd_low`, `salary_usd_high`).
   * Covers multiple business functions (*Engineering*, *Data & AI/ML*, *Product*, *Sales*, *Marketing*, *Operations*) and seniority levels (*Entry/Junior* through *Director/Executive*).
@@ -64,9 +64,3 @@ The rapid adoption of generative AI and shifting remote-work policies have resha
 * **Deployment:** `rsconnect` / `shinyapps.io`
 
 ---
-
-## 🚀 How to Run Locally
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/your-username/tech-ai-salaries-2026-shiny.git](https://github.com/your-username/tech-ai-salaries-2026-shiny.git)
