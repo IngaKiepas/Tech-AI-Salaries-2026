@@ -6,7 +6,7 @@
 
 An end-to-end statistical analysis and interactive web application built in **R** and **Shiny** investigating global compensation structures in the technology and Artificial Intelligence sector in 2026.
 
-🔗 **Live Interactive App:** [Launch Dashboard on shinyapps.io](https://your-username.shinyapps.io/tech-ai-salaries-2026/) *(replace with your live link once deployed)*
+🔗 **Live Interactive App:** to be added
 
 ---
 
